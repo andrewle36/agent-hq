@@ -1,0 +1,16 @@
+{
+  "name": "agent-hq",
+  "version": "1.0.0",
+  "description": "Multi-agent task router on Cloudflare Workers: single-use callback tokens, depth-limited hand-offs, runner fallback and a human approval step.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "test": "node --test --no-warnings test/*.test.js",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
